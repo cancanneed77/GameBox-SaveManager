@@ -1,0 +1,42 @@
+# ---------- 依赖 ----------
+node_modules/
+mobile/node_modules/
+
+# ---------- 构建产物 ----------
+dist/
+out/
+release/
+build/
+mobile/android/build/
+mobile/android/app/build/
+mobile/android/.gradle/
+mobile/android/capacitor-cordova-android-plugins/build/
+
+# ---------- 安装包：作为 GitHub Release 附件发布，不入库 ----------
+*.apk
+*.aab
+*.exe
+*.msi
+*.dmg
+*.AppImage
+*.zip
+
+# ---------- 本地环境配置 ----------
+mobile/android/local.properties
+mobile/android/.idea/
+.vscode/
+.idea/
+*.iml
+
+# ---------- 日志与临时文件 ----------
+*.log
+npm-debug.log*
+yarn-error.log*
+mobile/build-apk.log
+.DS_Store
+Thumbs.db
+*.tmp
+
+# ---------- 运行时数据 ----------
+GameBox-data/
+SaveLibrary/

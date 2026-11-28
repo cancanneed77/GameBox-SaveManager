@@ -1,0 +1,41 @@
+/* 移动端（安卓）适配 */
+/* 刘海屏/打孔屏/状态栏/手势条安全区：优先用原生测得的真实高度 */
+body {
+  padding-top: var(--safe-top, env(safe-area-inset-top, 0px));
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+@media (max-width: 768px) {
+  body { flex-direction: column; }
+  #sidebar {
+    width: 100%; min-width: 0; height: auto;
+    flex-direction: row; align-items: center;
+    padding: 8px 12px;
+    border-right: none; border-bottom: 1px solid var(--border);
+  }
+  .logo { padding: 0 14px 0 0; }
+  .logo-text { font-size: 18px; }
+  #sidebar nav { flex-direction: row; gap: 4px; flex: 1; }
+  .nav-btn { padding: 8px 12px; font-size: 13.5px; width: auto; }
+  .sidebar-footer { display: none; }
+
+  #main { height: auto; flex: 1; overflow: visible; }
+  #topbar { padding: 12px 12px 10px; }
+  #topbar h1 { font-size: 18px; }
+  .view { padding: 12px 12px 24px; }
+
+  .game-grid { grid-template-columns: 1fr; }
+  .toolbar { flex-direction: column; align-items: stretch; }
+  #search-input { max-width: none; }
+  .card-actions .btn { flex: 1; justify-content: center; }
+
+  .modal-box { width: 100%; max-width: calc(100vw - 16px); border-radius: 12px; }
+  .modal-body { padding: 14px; }
+  .platform-grid { grid-template-columns: repeat(2, 1fr); }
+  .connect-grid, .settings-grid { grid-template-columns: 1fr; }
+  .wizard-steps { padding: 10px 14px 0; }
+  .wstep { font-size: 12px; }
+
+  .sync-table { font-size: 12px; }
+  .sync-table th, .sync-table td { padding: 7px 6px; }
+  .btn { padding: 9px 14px; }
+}

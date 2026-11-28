@@ -1,0 +1,11 @@
+{
+  "appId": "com.gamebox.app",
+  "appName": "GameBox",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": false
+  },
+  "server": {
+    "androidScheme": "https"
+  }
+}

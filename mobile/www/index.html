@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<title>GameBox</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="mobile.css">
+</head>
+<body>
+<aside id="sidebar">
+  <div class="logo"><span class="logo-text">Game Box</span></div>
+  <nav>
+    <button class="nav-btn active" data-view="home">主页</button>
+    <button class="nav-btn" data-view="cloud">云盘</button>
+    <button class="nav-btn" data-view="settings">设置</button>
+  </nav>
+  <div class="sidebar-footer" id="sidebar-footer"></div>
+</aside>
+
+<main id="main">
+  <header id="topbar">
+    <h1 id="view-title">游戏列表</h1>
+    <div class="topbar-actions" id="topbar-actions">
+      <button id="btn-add" class="btn primary">＋ 加入存档</button>
+    </div>
+  </header>
+
+  <section id="view-home" class="view active">
+    <div class="toolbar">
+      <input id="search-input" type="text" placeholder="搜索游戏名…">
+      <div id="platform-filter" class="chips"></div>
+    </div>
+    <div id="game-grid" class="game-grid"></div>
+    <div id="home-empty" class="empty hidden">
+      <p class="empty-title">还没有保管任何存档</p>
+      <p class="muted">点击右上角「加入存档」，选择平台与存档文件即可开始</p>
+    </div>
+  </section>
+
+  <section id="view-cloud" class="view"></section>
+  <section id="view-settings" class="view"></section>
+</main>
+
+<div id="modal-root" class="modal-overlay hidden"></div>
+<div id="toast-root"></div>
+
+<script src="capacitor.js"></script>
+<script src="js/services.js"></script>
+<script src="js/native.js"></script>
+<script src="js/api.js"></script>
+<script src="js/wizard.js"></script>
+<script src="js/app.js"></script>
+<script src="js/cloud.js"></script>
+<script src="js/settings.js"></script>
+</body>
+</html>

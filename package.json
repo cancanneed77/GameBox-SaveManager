@@ -1,0 +1,13 @@
+{
+  "name": "game-box",
+  "productName": "GameBox",
+  "version": "1.0.0",
+  "description": "游戏存档管理器：本地保管、一键备份/恢复、坚果云同步",
+  "main": "electron/main.js",
+  "author": "GameBox",
+  "license": "MIT",
+  "private": true,
+  "dependencies": {
+    "fast-xml-parser": "^4.5.0"
+  }
+}

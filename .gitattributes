@@ -1,0 +1,10 @@
+# 统一换行符，避免 Windows 提交的 CRLF 污染仓库
+* text=auto eol=lf
+
+*.png binary
+*.jpg binary
+*.ico binary
+*.jar binary
+*.apk binary
+*.exe binary
+*.zip binary
